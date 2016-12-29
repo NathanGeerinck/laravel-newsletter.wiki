@@ -1,3 +1,5 @@
+
+
 You can use emojis at the Laravel Newsletter templates.
 
 ## Usage
