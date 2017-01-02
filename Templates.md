@@ -1,5 +1,15 @@
 At this page you can find the features of the Laravel Newsletter Templates.
 
+## Variables
+Here you have a list of all available variables:
+
+```````html```````
+%subject%
+%email%
+%name%
+%country%
+``````````````  
+
 ## Unsubscribe link
 You can add an unsubscribe link to your template. This link will be generated for every subsciber, and it's unique.
 
