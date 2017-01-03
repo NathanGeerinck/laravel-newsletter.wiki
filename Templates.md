@@ -5,9 +5,9 @@ Here you have a list of all available variables:
 
 ```````html```````
 {{ $subject }}
-{{ $email }}
-{{ $name }} 
-{{ $country }}
+{{ $recipient->email }}
+{{ $recipient->name }} 
+{{ $recipient->country }}
 ``````````````  
 
 ## Unsubscribe link
